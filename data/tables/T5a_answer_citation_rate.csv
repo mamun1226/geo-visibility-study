@@ -1,0 +1,6 @@
+surface,answers,answers_citing_a_focal_brand,pct_of_all_answers,answers_naming_a_brand,of_those_citing,pct_of_naming
+GO,40,34,85.0,34,34,100.0
+AIO,120,62,51.7,62,62,100.0
+GPT,120,28,23.3,55,28,50.9
+GEM,120,29,24.2,71,29,40.8
+ALL,400,153,38.2,222,153,68.9

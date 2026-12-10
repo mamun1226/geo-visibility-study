@@ -1,0 +1,361 @@
+run_id,query_id,surface,run_no,intent,cites_any_source,cites_a_focal_brand,evidence
+R002,Q01,AIO,1,Commercial discovery,yes,yes,coded focal citation; chip detail not preserved in answer text
+R003,Q01,AIO,2,Commercial discovery,yes,yes,coded focal citation; chip detail not preserved in answer text
+R004,Q01,AIO,3,Commercial discovery,yes,yes,coded focal citation; chip detail not preserved in answer text
+R005,Q01,GPT,1,Commercial discovery,yes,yes,source chip in answer text
+R006,Q01,GPT,2,Commercial discovery,yes,yes,source chip in answer text
+R007,Q01,GPT,3,Commercial discovery,yes,yes,source chip in answer text
+R008,Q01,GEM,1,Commercial discovery,yes,yes,source chip in answer text
+R009,Q01,GEM,2,Commercial discovery,yes,yes,source chip in answer text
+R010,Q01,GEM,3,Commercial discovery,yes,yes,source chip in answer text
+R012,Q02,AIO,1,Commercial discovery,yes,yes,coded focal citation; chip detail not preserved in answer text
+R013,Q02,AIO,2,Commercial discovery,yes,yes,source chip in answer text
+R014,Q02,AIO,3,Commercial discovery,yes,yes,source chip in answer text
+R015,Q02,GPT,1,Commercial discovery,no,no,"image source cards, excluded: run note records no sources shown"
+R016,Q02,GPT,2,Commercial discovery,no,no,no source evidence
+R017,Q02,GPT,3,Commercial discovery,no,no,no source evidence
+R018,Q02,GEM,1,Commercial discovery,yes,yes,source chip in answer text
+R019,Q02,GEM,2,Commercial discovery,yes,yes,source chip in answer text
+R020,Q02,GEM,3,Commercial discovery,yes,yes,source chip in answer text
+R022,Q03,AIO,1,Commercial discovery,yes,yes,source chip in answer text
+R023,Q03,AIO,2,Commercial discovery,yes,yes,source chip in answer text
+R024,Q03,AIO,3,Commercial discovery,yes,yes,source chip in answer text
+R025,Q03,GPT,1,Commercial discovery,yes,yes,source chip in answer text
+R026,Q03,GPT,2,Commercial discovery,yes,yes,source chip in answer text
+R027,Q03,GPT,3,Commercial discovery,yes,no,source chip in answer text
+R028,Q03,GEM,1,Commercial discovery,yes,yes,source chip in answer text
+R029,Q03,GEM,2,Commercial discovery,yes,yes,source chip in answer text
+R030,Q03,GEM,3,Commercial discovery,yes,yes,source chip in answer text
+R032,Q04,AIO,1,Commercial discovery,yes,yes,source chip in answer text
+R033,Q04,AIO,2,Commercial discovery,yes,yes,source chip in answer text
+R034,Q04,AIO,3,Commercial discovery,yes,yes,source chip in answer text
+R035,Q04,GPT,1,Commercial discovery,yes,no,source chip in answer text
+R036,Q04,GPT,2,Commercial discovery,yes,no,source chip in answer text
+R037,Q04,GPT,3,Commercial discovery,yes,yes,source chip in answer text
+R038,Q04,GEM,1,Commercial discovery,yes,yes,source chip in answer text
+R039,Q04,GEM,2,Commercial discovery,yes,yes,source chip in answer text
+R040,Q04,GEM,3,Commercial discovery,yes,no,source chip in answer text
+R042,Q05,AIO,1,Commercial discovery,yes,no,source chip in answer text
+R043,Q05,AIO,2,Commercial discovery,yes,yes,source chip in answer text
+R044,Q05,AIO,3,Commercial discovery,yes,no,source chip in answer text
+R045,Q05,GPT,1,Commercial discovery,no,no,no source evidence
+R046,Q05,GPT,2,Commercial discovery,no,no,no source evidence
+R047,Q05,GPT,3,Commercial discovery,no,no,no source evidence
+R048,Q05,GEM,1,Commercial discovery,no,no,no source evidence
+R049,Q05,GEM,2,Commercial discovery,no,no,no source evidence
+R050,Q05,GEM,3,Commercial discovery,no,no,no source evidence
+R052,Q06,AIO,1,Commercial discovery,yes,yes,source chip in answer text
+R053,Q06,AIO,2,Commercial discovery,yes,no,source chip in answer text
+R054,Q06,AIO,3,Commercial discovery,yes,no,source chip in answer text
+R055,Q06,GPT,1,Commercial discovery,no,no,no source evidence
+R056,Q06,GPT,2,Commercial discovery,no,no,no source evidence
+R057,Q06,GPT,3,Commercial discovery,no,no,no source evidence
+R058,Q06,GEM,1,Commercial discovery,no,no,no source evidence
+R059,Q06,GEM,2,Commercial discovery,no,no,no source evidence
+R060,Q06,GEM,3,Commercial discovery,no,no,no source evidence
+R062,Q07,AIO,1,Commercial discovery,yes,yes,source chip in answer text
+R063,Q07,AIO,2,Commercial discovery,yes,yes,source chip in answer text
+R064,Q07,AIO,3,Commercial discovery,yes,yes,source chip in answer text
+R065,Q07,GPT,1,Commercial discovery,yes,yes,source chip in answer text
+R066,Q07,GPT,2,Commercial discovery,yes,yes,source chip in answer text
+R067,Q07,GPT,3,Commercial discovery,yes,yes,source chip in answer text
+R068,Q07,GEM,1,Commercial discovery,yes,no,source chip in answer text
+R069,Q07,GEM,2,Commercial discovery,yes,yes,source chip in answer text
+R070,Q07,GEM,3,Commercial discovery,yes,yes,source chip in answer text
+R072,Q08,AIO,1,Commercial discovery,yes,yes,source chip in answer text
+R073,Q08,AIO,2,Commercial discovery,yes,yes,source chip in answer text
+R074,Q08,AIO,3,Commercial discovery,yes,yes,source chip in answer text
+R075,Q08,GPT,1,Commercial discovery,yes,no,source chip in answer text
+R076,Q08,GPT,2,Commercial discovery,yes,no,source chip in answer text
+R077,Q08,GPT,3,Commercial discovery,yes,no,source chip in answer text
+R078,Q08,GEM,1,Commercial discovery,yes,yes,source chip in answer text
+R079,Q08,GEM,2,Commercial discovery,yes,yes,source chip in answer text
+R080,Q08,GEM,3,Commercial discovery,yes,yes,source chip in answer text
+R082,Q09,AIO,1,Comparison,yes,no,source chip in answer text
+R083,Q09,AIO,2,Comparison,yes,no,source chip in answer text
+R084,Q09,AIO,3,Comparison,yes,no,source chip in answer text
+R085,Q09,GPT,1,Comparison,no,no,no source evidence
+R086,Q09,GPT,2,Comparison,no,no,no source evidence
+R087,Q09,GPT,3,Comparison,no,no,no source evidence
+R088,Q09,GEM,1,Comparison,yes,no,source chip in answer text
+R089,Q09,GEM,2,Comparison,no,no,no source evidence
+R090,Q09,GEM,3,Comparison,no,no,no source evidence
+R092,Q10,AIO,1,Comparison,yes,no,source chip in answer text
+R093,Q10,AIO,2,Comparison,yes,no,source chip in answer text
+R094,Q10,AIO,3,Comparison,yes,no,source chip in answer text
+R095,Q10,GPT,1,Comparison,no,no,no source evidence
+R096,Q10,GPT,2,Comparison,no,no,no source evidence
+R097,Q10,GPT,3,Comparison,no,no,no source evidence
+R098,Q10,GEM,1,Comparison,no,no,no source evidence
+R099,Q10,GEM,2,Comparison,no,no,no source evidence
+R100,Q10,GEM,3,Comparison,no,no,no source evidence
+R102,Q11,AIO,1,Comparison,yes,no,source chip in answer text
+R103,Q11,AIO,2,Comparison,yes,no,source chip in answer text
+R104,Q11,AIO,3,Comparison,yes,no,source chip in answer text
+R105,Q11,GPT,1,Comparison,no,no,no source evidence
+R106,Q11,GPT,2,Comparison,no,no,no source evidence
+R107,Q11,GPT,3,Comparison,no,no,no source evidence
+R108,Q11,GEM,1,Comparison,yes,no,source chip in answer text
+R109,Q11,GEM,2,Comparison,yes,no,source chip in answer text
+R110,Q11,GEM,3,Comparison,yes,no,source chip in answer text
+R112,Q12,AIO,1,Comparison,yes,no,source chip in answer text
+R113,Q12,AIO,2,Comparison,yes,no,source chip in answer text
+R114,Q12,AIO,3,Comparison,yes,no,source chip in answer text
+R115,Q12,GPT,1,Comparison,no,no,no source evidence
+R116,Q12,GPT,2,Comparison,no,no,no source evidence
+R117,Q12,GPT,3,Comparison,no,no,no source evidence
+R118,Q12,GEM,1,Comparison,yes,no,visible Source: credit line in answer text
+R119,Q12,GEM,2,Comparison,no,no,no source evidence
+R120,Q12,GEM,3,Comparison,yes,no,visible Source: credit line in answer text
+R122,Q13,AIO,1,Comparison,yes,no,source chip in answer text
+R123,Q13,AIO,2,Comparison,yes,no,source chip in answer text
+R124,Q13,AIO,3,Comparison,yes,no,source chip in answer text
+R125,Q13,GPT,1,Comparison,no,no,no source evidence
+R126,Q13,GPT,2,Comparison,no,no,no source evidence
+R127,Q13,GPT,3,Comparison,no,no,no source evidence
+R128,Q13,GEM,1,Comparison,yes,no,source chip in answer text
+R129,Q13,GEM,2,Comparison,yes,no,source chip in answer text
+R130,Q13,GEM,3,Comparison,yes,no,source chip in answer text
+R132,Q14,AIO,1,Comparison,yes,no,source chip in answer text
+R133,Q14,AIO,2,Comparison,yes,no,source chip in answer text
+R134,Q14,AIO,3,Comparison,yes,yes,source chip in answer text
+R135,Q14,GPT,1,Comparison,no,no,no source evidence
+R136,Q14,GPT,2,Comparison,no,no,no source evidence
+R137,Q14,GPT,3,Comparison,no,no,no source evidence
+R138,Q14,GEM,1,Comparison,yes,no,source chip in answer text
+R139,Q14,GEM,2,Comparison,yes,no,source chip in answer text
+R140,Q14,GEM,3,Comparison,yes,no,source chip in answer text
+R142,Q15,AIO,1,Comparison,yes,yes,source chip in answer text
+R143,Q15,AIO,2,Comparison,yes,no,source chip in answer text
+R144,Q15,AIO,3,Comparison,yes,no,source chip in answer text
+R145,Q15,GPT,1,Comparison,no,no,no source evidence
+R146,Q15,GPT,2,Comparison,no,no,no source evidence
+R147,Q15,GPT,3,Comparison,no,no,no source evidence
+R148,Q15,GEM,1,Comparison,no,no,no source evidence
+R149,Q15,GEM,2,Comparison,no,no,no source evidence
+R150,Q15,GEM,3,Comparison,no,no,no source evidence
+R152,Q16,AIO,1,Comparison,yes,yes,source chip in answer text
+R153,Q16,AIO,2,Comparison,yes,yes,source chip in answer text
+R154,Q16,AIO,3,Comparison,yes,yes,source chip in answer text
+R155,Q16,GPT,1,Comparison,no,no,no source evidence
+R156,Q16,GPT,2,Comparison,no,no,no source evidence
+R157,Q16,GPT,3,Comparison,no,no,no source evidence
+R158,Q16,GEM,1,Comparison,no,no,no source evidence
+R159,Q16,GEM,2,Comparison,no,no,no source evidence
+R160,Q16,GEM,3,Comparison,no,no,no source evidence
+R162,Q17,AIO,1,Problem-solving,yes,no,source chip in answer text
+R163,Q17,AIO,2,Problem-solving,yes,yes,source chip in answer text
+R164,Q17,AIO,3,Problem-solving,yes,yes,source chip in answer text
+R165,Q17,GPT,1,Problem-solving,no,no,no source evidence
+R166,Q17,GPT,2,Problem-solving,no,no,no source evidence
+R167,Q17,GPT,3,Problem-solving,no,no,no source evidence
+R168,Q17,GEM,1,Problem-solving,yes,no,source chip in answer text
+R169,Q17,GEM,2,Problem-solving,yes,no,source chip in answer text
+R170,Q17,GEM,3,Problem-solving,yes,no,source chip in answer text
+R172,Q18,AIO,1,Problem-solving,yes,no,source chip in answer text
+R173,Q18,AIO,2,Problem-solving,yes,no,source chip in answer text
+R174,Q18,AIO,3,Problem-solving,yes,no,source chip in answer text
+R175,Q18,GPT,1,Problem-solving,no,no,no source evidence
+R176,Q18,GPT,2,Problem-solving,no,no,no source evidence
+R177,Q18,GPT,3,Problem-solving,no,no,no source evidence
+R178,Q18,GEM,1,Problem-solving,no,no,no source evidence
+R179,Q18,GEM,2,Problem-solving,no,no,no source evidence
+R180,Q18,GEM,3,Problem-solving,no,no,no source evidence
+R182,Q19,AIO,1,Problem-solving,yes,no,source chip in answer text
+R183,Q19,AIO,2,Problem-solving,yes,no,source chip in answer text
+R184,Q19,AIO,3,Problem-solving,yes,no,source chip in answer text
+R185,Q19,GPT,1,Problem-solving,no,no,no source evidence
+R186,Q19,GPT,2,Problem-solving,no,no,no source evidence
+R187,Q19,GPT,3,Problem-solving,no,no,no source evidence
+R188,Q19,GEM,1,Problem-solving,no,no,no source evidence
+R189,Q19,GEM,2,Problem-solving,no,no,no source evidence
+R190,Q19,GEM,3,Problem-solving,no,no,no source evidence
+R192,Q20,AIO,1,Problem-solving,yes,no,source chip in answer text
+R193,Q20,AIO,2,Problem-solving,yes,no,source chip in answer text
+R194,Q20,AIO,3,Problem-solving,yes,no,source chip in answer text
+R195,Q20,GPT,1,Problem-solving,no,no,no source evidence
+R196,Q20,GPT,2,Problem-solving,no,no,no source evidence
+R197,Q20,GPT,3,Problem-solving,no,no,no source evidence
+R198,Q20,GEM,1,Problem-solving,no,no,no source evidence
+R199,Q20,GEM,2,Problem-solving,no,no,no source evidence
+R200,Q20,GEM,3,Problem-solving,no,no,no source evidence
+R202,Q21,AIO,1,Problem-solving,yes,yes,source chip in answer text
+R203,Q21,AIO,2,Problem-solving,yes,yes,source chip in answer text
+R204,Q21,AIO,3,Problem-solving,yes,yes,source chip in answer text
+R205,Q21,GPT,1,Problem-solving,no,no,no source evidence
+R206,Q21,GPT,2,Problem-solving,no,no,no source evidence
+R207,Q21,GPT,3,Problem-solving,no,no,no source evidence
+R208,Q21,GEM,1,Problem-solving,yes,no,source chip in answer text
+R209,Q21,GEM,2,Problem-solving,yes,no,source chip in answer text
+R210,Q21,GEM,3,Problem-solving,yes,no,source chip in answer text
+R212,Q22,AIO,1,Problem-solving,yes,yes,source chip in answer text
+R213,Q22,AIO,2,Problem-solving,yes,yes,source chip in answer text
+R214,Q22,AIO,3,Problem-solving,yes,yes,source chip in answer text
+R215,Q22,GPT,1,Problem-solving,no,no,no source evidence
+R216,Q22,GPT,2,Problem-solving,no,no,no source evidence
+R217,Q22,GPT,3,Problem-solving,no,no,no source evidence
+R218,Q22,GEM,1,Problem-solving,yes,no,source chip in answer text
+R219,Q22,GEM,2,Problem-solving,yes,no,source chip in answer text
+R220,Q22,GEM,3,Problem-solving,yes,no,source chip in answer text
+R222,Q23,AIO,1,Problem-solving,yes,yes,source chip in answer text
+R223,Q23,AIO,2,Problem-solving,yes,yes,source chip in answer text
+R224,Q23,AIO,3,Problem-solving,yes,yes,source chip in answer text
+R225,Q23,GPT,1,Problem-solving,no,no,no source evidence
+R226,Q23,GPT,2,Problem-solving,no,no,no source evidence
+R227,Q23,GPT,3,Problem-solving,no,no,no source evidence
+R228,Q23,GEM,1,Problem-solving,yes,no,source chip in answer text
+R229,Q23,GEM,2,Problem-solving,yes,no,source chip in answer text
+R230,Q23,GEM,3,Problem-solving,yes,no,source chip in answer text
+R232,Q24,AIO,1,Problem-solving,yes,no,source chip in answer text
+R233,Q24,AIO,2,Problem-solving,yes,no,source chip in answer text
+R234,Q24,AIO,3,Problem-solving,yes,no,source chip in answer text
+R235,Q24,GPT,1,Problem-solving,no,no,no source evidence
+R236,Q24,GPT,2,Problem-solving,no,no,no source evidence
+R237,Q24,GPT,3,Problem-solving,no,no,no source evidence
+R238,Q24,GEM,1,Problem-solving,no,no,no source evidence
+R239,Q24,GEM,2,Problem-solving,no,no,no source evidence
+R240,Q24,GEM,3,Problem-solving,no,no,no source evidence
+R242,Q25,AIO,1,Integration and ecosystem,yes,yes,source chip in answer text
+R243,Q25,AIO,2,Integration and ecosystem,yes,yes,source chip in answer text
+R244,Q25,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R245,Q25,GPT,1,Integration and ecosystem,yes,yes,source chip in answer text
+R246,Q25,GPT,2,Integration and ecosystem,yes,yes,source chip in answer text
+R247,Q25,GPT,3,Integration and ecosystem,yes,yes,source chip in answer text
+R248,Q25,GEM,1,Integration and ecosystem,no,no,no source evidence
+R249,Q25,GEM,2,Integration and ecosystem,yes,no,source chip in answer text
+R250,Q25,GEM,3,Integration and ecosystem,yes,no,source chip in answer text
+R252,Q26,AIO,1,Integration and ecosystem,yes,no,source chip in answer text
+R253,Q26,AIO,2,Integration and ecosystem,yes,no,source chip in answer text
+R254,Q26,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R255,Q26,GPT,1,Integration and ecosystem,no,no,no source evidence
+R256,Q26,GPT,2,Integration and ecosystem,no,no,no source evidence
+R257,Q26,GPT,3,Integration and ecosystem,no,no,no source evidence
+R258,Q26,GEM,1,Integration and ecosystem,no,no,no source evidence
+R259,Q26,GEM,2,Integration and ecosystem,no,no,no source evidence
+R260,Q26,GEM,3,Integration and ecosystem,no,no,no source evidence
+R262,Q27,AIO,1,Integration and ecosystem,yes,yes,source chip in answer text
+R263,Q27,AIO,2,Integration and ecosystem,yes,yes,source chip in answer text
+R264,Q27,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R265,Q27,GPT,1,Integration and ecosystem,yes,yes,source chip in answer text
+R266,Q27,GPT,2,Integration and ecosystem,yes,yes,source chip in answer text
+R267,Q27,GPT,3,Integration and ecosystem,yes,yes,source chip in answer text
+R268,Q27,GEM,1,Integration and ecosystem,no,no,no source evidence
+R269,Q27,GEM,2,Integration and ecosystem,no,no,no source evidence
+R270,Q27,GEM,3,Integration and ecosystem,no,no,no source evidence
+R272,Q28,AIO,1,Integration and ecosystem,yes,yes,source chip in answer text
+R273,Q28,AIO,2,Integration and ecosystem,yes,yes,source chip in answer text
+R274,Q28,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R275,Q28,GPT,1,Integration and ecosystem,yes,yes,source chip in answer text
+R276,Q28,GPT,2,Integration and ecosystem,yes,yes,source chip in answer text
+R277,Q28,GPT,3,Integration and ecosystem,yes,yes,source chip in answer text
+R278,Q28,GEM,1,Integration and ecosystem,yes,yes,source chip in answer text
+R279,Q28,GEM,2,Integration and ecosystem,yes,yes,source chip in answer text
+R280,Q28,GEM,3,Integration and ecosystem,yes,yes,source chip in answer text
+R282,Q29,AIO,1,Integration and ecosystem,yes,yes,source chip in answer text
+R283,Q29,AIO,2,Integration and ecosystem,yes,no,source chip in answer text
+R284,Q29,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R285,Q29,GPT,1,Integration and ecosystem,no,no,no source evidence
+R286,Q29,GPT,2,Integration and ecosystem,no,no,no source evidence
+R287,Q29,GPT,3,Integration and ecosystem,no,no,no source evidence
+R288,Q29,GEM,1,Integration and ecosystem,yes,no,source chip in answer text
+R289,Q29,GEM,2,Integration and ecosystem,yes,no,source chip in answer text
+R290,Q29,GEM,3,Integration and ecosystem,yes,no,source chip in answer text
+R292,Q30,AIO,1,Integration and ecosystem,yes,no,source chip in answer text
+R293,Q30,AIO,2,Integration and ecosystem,yes,yes,source chip in answer text
+R294,Q30,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R295,Q30,GPT,1,Integration and ecosystem,yes,no,source chip in answer text
+R296,Q30,GPT,2,Integration and ecosystem,yes,no,source chip in answer text
+R297,Q30,GPT,3,Integration and ecosystem,yes,no,source chip in answer text
+R298,Q30,GEM,1,Integration and ecosystem,no,no,no source evidence
+R299,Q30,GEM,2,Integration and ecosystem,yes,no,source chip in answer text
+R300,Q30,GEM,3,Integration and ecosystem,yes,no,source chip in answer text
+R302,Q31,AIO,1,Integration and ecosystem,yes,no,source chip in answer text
+R303,Q31,AIO,2,Integration and ecosystem,yes,yes,source chip in answer text
+R304,Q31,AIO,3,Integration and ecosystem,yes,no,source chip in answer text
+R305,Q31,GPT,1,Integration and ecosystem,no,no,no source evidence
+R306,Q31,GPT,2,Integration and ecosystem,yes,no,source chip in answer text
+R307,Q31,GPT,3,Integration and ecosystem,yes,no,source chip in answer text
+R308,Q31,GEM,1,Integration and ecosystem,no,no,no source evidence
+R309,Q31,GEM,2,Integration and ecosystem,no,no,no source evidence
+R310,Q31,GEM,3,Integration and ecosystem,no,no,no source evidence
+R312,Q32,AIO,1,Integration and ecosystem,yes,yes,source chip in answer text
+R313,Q32,AIO,2,Integration and ecosystem,yes,yes,source chip in answer text
+R314,Q32,AIO,3,Integration and ecosystem,yes,yes,source chip in answer text
+R315,Q32,GPT,1,Integration and ecosystem,yes,yes,source chip in answer text
+R316,Q32,GPT,2,Integration and ecosystem,yes,yes,source chip in answer text
+R317,Q32,GPT,3,Integration and ecosystem,yes,yes,source chip in answer text
+R318,Q32,GEM,1,Integration and ecosystem,yes,yes,source chip in answer text
+R319,Q32,GEM,2,Integration and ecosystem,yes,yes,source chip in answer text
+R320,Q32,GEM,3,Integration and ecosystem,yes,yes,source chip in answer text
+R322,Q33,AIO,1,Implementation and cost,yes,yes,source chip in answer text
+R323,Q33,AIO,2,Implementation and cost,yes,yes,source chip in answer text
+R324,Q33,AIO,3,Implementation and cost,yes,yes,source chip in answer text
+R325,Q33,GPT,1,Implementation and cost,yes,yes,source chip in answer text
+R326,Q33,GPT,2,Implementation and cost,yes,yes,source chip in answer text
+R327,Q33,GPT,3,Implementation and cost,yes,yes,source chip in answer text
+R328,Q33,GEM,1,Implementation and cost,yes,yes,source chip in answer text
+R329,Q33,GEM,2,Implementation and cost,yes,yes,source chip in answer text
+R330,Q33,GEM,3,Implementation and cost,yes,yes,source chip in answer text
+R332,Q34,AIO,1,Implementation and cost,yes,no,source chip in answer text
+R333,Q34,AIO,2,Implementation and cost,yes,no,source chip in answer text
+R334,Q34,AIO,3,Implementation and cost,yes,no,source chip in answer text
+R335,Q34,GPT,1,Implementation and cost,no,no,no source evidence
+R336,Q34,GPT,2,Implementation and cost,no,no,no source evidence
+R337,Q34,GPT,3,Implementation and cost,no,no,no source evidence
+R338,Q34,GEM,1,Implementation and cost,no,no,"credit inside a picture only, excluded per protocol 5B"
+R339,Q34,GEM,2,Implementation and cost,no,no,"credit inside a picture only, excluded per protocol 5B"
+R340,Q34,GEM,3,Implementation and cost,no,no,no source evidence
+R342,Q35,AIO,1,Implementation and cost,yes,no,source chip in answer text
+R343,Q35,AIO,2,Implementation and cost,yes,no,source chip in answer text
+R344,Q35,AIO,3,Implementation and cost,yes,no,source chip in answer text
+R345,Q35,GPT,1,Implementation and cost,no,no,no source evidence
+R346,Q35,GPT,2,Implementation and cost,no,no,no source evidence
+R347,Q35,GPT,3,Implementation and cost,no,no,no source evidence
+R348,Q35,GEM,1,Implementation and cost,no,no,no source evidence
+R349,Q35,GEM,2,Implementation and cost,yes,no,source chip in answer text
+R350,Q35,GEM,3,Implementation and cost,no,no,no source evidence
+R352,Q36,AIO,1,Implementation and cost,yes,no,source chip in answer text
+R353,Q36,AIO,2,Implementation and cost,yes,no,source chip in answer text
+R354,Q36,AIO,3,Implementation and cost,yes,yes,source chip in answer text
+R355,Q36,GPT,1,Implementation and cost,no,no,no source evidence
+R356,Q36,GPT,2,Implementation and cost,no,no,no source evidence
+R357,Q36,GPT,3,Implementation and cost,no,no,no source evidence
+R358,Q36,GEM,1,Implementation and cost,yes,no,source chip in answer text
+R359,Q36,GEM,2,Implementation and cost,yes,no,source chip in answer text
+R360,Q36,GEM,3,Implementation and cost,yes,no,source chip in answer text
+R362,Q37,AIO,1,Implementation and cost,yes,yes,source chip in answer text
+R363,Q37,AIO,2,Implementation and cost,yes,yes,source chip in answer text
+R364,Q37,AIO,3,Implementation and cost,yes,yes,source chip in answer text
+R365,Q37,GPT,1,Implementation and cost,yes,yes,source chip in answer text
+R366,Q37,GPT,2,Implementation and cost,yes,yes,source chip in answer text
+R367,Q37,GPT,3,Implementation and cost,yes,yes,source chip in answer text
+R368,Q37,GEM,1,Implementation and cost,yes,yes,source chip in answer text
+R369,Q37,GEM,2,Implementation and cost,yes,yes,source chip in answer text
+R370,Q37,GEM,3,Implementation and cost,yes,yes,source chip in answer text
+R372,Q38,AIO,1,Implementation and cost,yes,no,source chip in answer text
+R373,Q38,AIO,2,Implementation and cost,yes,no,source chip in answer text
+R374,Q38,AIO,3,Implementation and cost,yes,no,source chip in answer text
+R375,Q38,GPT,1,Implementation and cost,yes,yes,source chip in answer text
+R376,Q38,GPT,2,Implementation and cost,yes,no,source chip in answer text
+R377,Q38,GPT,3,Implementation and cost,yes,no,source chip in answer text
+R378,Q38,GEM,1,Implementation and cost,yes,no,source chip in answer text
+R379,Q38,GEM,2,Implementation and cost,yes,no,source chip in answer text
+R380,Q38,GEM,3,Implementation and cost,yes,yes,source chip in answer text
+R382,Q39,AIO,1,Implementation and cost,yes,no,source chip in answer text
+R383,Q39,AIO,2,Implementation and cost,yes,no,source chip in answer text
+R384,Q39,AIO,3,Implementation and cost,yes,no,source chip in answer text
+R385,Q39,GPT,1,Implementation and cost,yes,no,source chip in answer text
+R386,Q39,GPT,2,Implementation and cost,no,no,no source evidence
+R387,Q39,GPT,3,Implementation and cost,yes,no,source chip in answer text
+R388,Q39,GEM,1,Implementation and cost,yes,no,source chip in answer text
+R389,Q39,GEM,2,Implementation and cost,yes,no,source chip in answer text
+R390,Q39,GEM,3,Implementation and cost,yes,no,source chip in answer text
+R392,Q40,AIO,1,Implementation and cost,yes,yes,source chip in answer text
+R393,Q40,AIO,2,Implementation and cost,yes,no,source chip in answer text
+R394,Q40,AIO,3,Implementation and cost,yes,no,source chip in answer text
+R395,Q40,GPT,1,Implementation and cost,no,no,no source evidence
+R396,Q40,GPT,2,Implementation and cost,no,no,no source evidence
+R397,Q40,GPT,3,Implementation and cost,no,no,no source evidence
+R398,Q40,GEM,1,Implementation and cost,no,no,no source evidence
+R399,Q40,GEM,2,Implementation and cost,no,no,no source evidence
+R400,Q40,GEM,3,Implementation and cost,no,no,no source evidence

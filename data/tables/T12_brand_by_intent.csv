@@ -1,0 +1,51 @@
+brand,intent,GO_named,GO_answers,GO_mention_pct,GO_cited,GO_cited_pct_of_named,AIO_named,AIO_answers,AIO_mention_pct,AIO_cited,AIO_cited_pct_of_named,GPT_named,GPT_answers,GPT_mention_pct,GPT_cited,GPT_cited_pct_of_named,GEM_named,GEM_answers,GEM_mention_pct,GEM_cited,GEM_cited_pct_of_named
+SPS Commerce,Commercial discovery,7,8,87.5,7,100.0,13,24,54.2,12,92.3,20,24,83.3,7,35.0,23,24,95.8,14,60.9
+SPS Commerce,Comparison,0,8,0.0,0,,1,24,4.2,1,100.0,1,24,4.2,0,0.0,4,24,16.7,0,0.0
+SPS Commerce,Problem-solving,2,8,25.0,2,100.0,5,24,20.8,5,100.0,6,24,25.0,0,0.0,4,24,16.7,0,0.0
+SPS Commerce,Integration and ecosystem,5,8,62.5,5,100.0,13,24,54.2,13,100.0,14,24,58.3,12,85.7,19,24,79.2,5,26.3
+SPS Commerce,Implementation and cost,2,8,25.0,2,100.0,1,24,4.2,1,100.0,11,24,45.8,6,54.5,11,24,45.8,7,63.6
+Cleo,Commercial discovery,7,8,87.5,7,100.0,19,24,79.2,19,100.0,15,24,62.5,6,40.0,18,24,75.0,10,55.6
+Cleo,Comparison,1,8,12.5,1,100.0,3,24,12.5,3,100.0,0,24,0.0,0,,3,24,12.5,0,0.0
+Cleo,Problem-solving,3,8,37.5,3,100.0,5,24,20.8,5,100.0,4,24,16.7,0,0.0,2,24,8.3,0,0.0
+Cleo,Integration and ecosystem,2,8,25.0,2,100.0,14,24,58.3,14,100.0,2,24,8.3,1,50.0,15,24,62.5,4,26.7
+Cleo,Implementation and cost,3,8,37.5,3,100.0,5,24,20.8,5,100.0,9,24,37.5,4,44.4,8,24,33.3,3,37.5
+TrueCommerce,Commercial discovery,7,8,87.5,7,100.0,19,24,79.2,18,94.7,20,24,83.3,8,40.0,23,24,95.8,12,52.2
+TrueCommerce,Comparison,4,8,50.0,4,100.0,1,24,4.2,1,100.0,0,24,0.0,0,,4,24,16.7,0,0.0
+TrueCommerce,Problem-solving,2,8,25.0,2,100.0,1,24,4.2,1,100.0,0,24,0.0,0,,2,24,8.3,0,0.0
+TrueCommerce,Integration and ecosystem,7,8,87.5,7,100.0,13,24,54.2,13,100.0,12,24,50.0,12,100.0,16,24,66.7,6,37.5
+TrueCommerce,Implementation and cost,4,8,50.0,4,100.0,1,24,4.2,1,100.0,11,24,45.8,6,54.5,11,24,45.8,7,63.6
+OpenText,Commercial discovery,5,8,62.5,5,100.0,6,24,25.0,6,100.0,12,24,50.0,5,41.7,13,24,54.2,5,38.5
+OpenText,Comparison,0,8,0.0,0,,0,24,0.0,0,,1,24,4.2,0,0.0,1,24,4.2,0,0.0
+OpenText,Problem-solving,1,8,12.5,1,100.0,0,24,0.0,0,,2,24,8.3,0,0.0,0,24,0.0,0,
+OpenText,Integration and ecosystem,1,8,12.5,1,100.0,5,24,20.8,5,100.0,3,24,12.5,0,0.0,5,24,20.8,0,0.0
+OpenText,Implementation and cost,0,8,0.0,0,,0,24,0.0,0,,3,24,12.5,0,0.0,0,24,0.0,0,
+IBM Sterling,Commercial discovery,1,8,12.5,1,100.0,7,24,29.2,7,100.0,9,24,37.5,5,55.6,12,24,50.0,6,50.0
+IBM Sterling,Comparison,0,8,0.0,0,,1,24,4.2,1,100.0,1,24,4.2,0,0.0,0,24,0.0,0,
+IBM Sterling,Problem-solving,0,8,0.0,0,,0,24,0.0,0,,4,24,16.7,0,0.0,0,24,0.0,0,
+IBM Sterling,Integration and ecosystem,0,8,0.0,0,,0,24,0.0,0,,3,24,12.5,0,0.0,5,24,20.8,0,0.0
+IBM Sterling,Implementation and cost,0,8,0.0,0,,0,24,0.0,0,,4,24,16.7,0,0.0,0,24,0.0,0,
+Orderful,Commercial discovery,5,8,62.5,5,100.0,11,24,45.8,9,81.8,20,24,83.3,9,45.0,18,24,75.0,12,66.7
+Orderful,Comparison,2,8,25.0,2,100.0,3,24,12.5,3,100.0,0,24,0.0,0,,4,24,16.7,0,0.0
+Orderful,Problem-solving,0,8,0.0,0,,3,24,12.5,3,100.0,0,24,0.0,0,,2,24,8.3,0,0.0
+Orderful,Integration and ecosystem,1,8,12.5,1,100.0,5,24,20.8,5,100.0,7,24,29.2,7,100.0,8,24,33.3,2,25.0
+Orderful,Implementation and cost,1,8,12.5,1,100.0,6,24,25.0,6,100.0,8,24,33.3,7,87.5,9,24,37.5,7,77.8
+1 EDI Source,Commercial discovery,2,8,25.0,2,100.0,3,24,12.5,3,100.0,0,24,0.0,0,,0,24,0.0,0,
+1 EDI Source,Comparison,0,8,0.0,0,,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+1 EDI Source,Problem-solving,2,8,25.0,2,100.0,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+1 EDI Source,Integration and ecosystem,0,8,0.0,0,,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+1 EDI Source,Implementation and cost,1,8,12.5,1,100.0,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+eZCom,Commercial discovery,1,8,12.5,1,100.0,3,24,12.5,3,100.0,7,24,29.2,2,28.6,6,24,25.0,5,83.3
+eZCom,Comparison,0,8,0.0,0,,3,24,12.5,3,100.0,0,24,0.0,0,,0,24,0.0,0,
+eZCom,Problem-solving,0,8,0.0,0,,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+eZCom,Integration and ecosystem,0,8,0.0,0,,0,24,0.0,0,,0,24,0.0,0,,3,24,12.5,2,66.7
+eZCom,Implementation and cost,2,8,25.0,2,100.0,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+Boomi,Commercial discovery,3,8,37.5,3,100.0,3,24,12.5,3,100.0,8,24,33.3,4,50.0,11,24,45.8,2,18.2
+Boomi,Comparison,0,8,0.0,0,,3,24,12.5,3,100.0,0,24,0.0,0,,8,24,33.3,0,0.0
+Boomi,Problem-solving,0,8,0.0,0,,0,24,0.0,0,,4,24,16.7,0,0.0,4,24,16.7,0,0.0
+Boomi,Integration and ecosystem,1,8,12.5,1,100.0,0,24,0.0,0,,6,24,25.0,4,66.7,13,24,54.2,1,7.7
+Boomi,Implementation and cost,0,8,0.0,0,,0,24,0.0,0,,6,24,25.0,2,33.3,4,24,16.7,4,100.0
+SEEBURGER,Commercial discovery,1,8,12.5,1,100.0,0,24,0.0,0,,2,24,8.3,1,50.0,10,24,41.7,6,60.0
+SEEBURGER,Comparison,1,8,12.5,1,100.0,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+SEEBURGER,Problem-solving,0,8,0.0,0,,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,
+SEEBURGER,Integration and ecosystem,2,8,25.0,2,100.0,0,24,0.0,0,,1,24,4.2,0,0.0,1,24,4.2,0,0.0
+SEEBURGER,Implementation and cost,1,8,12.5,1,100.0,0,24,0.0,0,,0,24,0.0,0,,0,24,0.0,0,

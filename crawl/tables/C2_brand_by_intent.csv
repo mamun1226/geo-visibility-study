@@ -1,0 +1,46 @@
+brand,group,intent,pages_on_intent,pages_analysed,kw_page_share_pct,ai_named,ai_answers,ai_mention_rate_pct,go_named,go_answers,go_mention_rate_pct
+SPS Commerce,Focal,Commercial discovery,55,154,35.7,56,72,77.8,7,8,87.5
+SPS Commerce,Focal,Comparison,0,154,0.0,6,72,8.3,0,8,0.0
+SPS Commerce,Focal,Problem-solving,9,154,5.8,15,72,20.8,2,8,25.0
+SPS Commerce,Focal,Integration and ecosystem,38,154,24.7,46,72,63.9,5,8,62.5
+SPS Commerce,Focal,Implementation and cost,8,154,5.2,23,72,31.9,2,8,25.0
+TrueCommerce,Focal,Commercial discovery,43,147,29.3,62,72,86.1,7,8,87.5
+TrueCommerce,Focal,Comparison,9,147,6.1,5,72,6.9,4,8,50.0
+TrueCommerce,Focal,Problem-solving,9,147,6.1,3,72,4.2,2,8,25.0
+TrueCommerce,Focal,Integration and ecosystem,71,147,48.3,41,72,56.9,7,8,87.5
+TrueCommerce,Focal,Implementation and cost,5,147,3.4,23,72,31.9,4,8,50.0
+Cleo,Focal,Commercial discovery,58,103,56.3,52,72,72.2,7,8,87.5
+Cleo,Focal,Comparison,9,103,8.7,6,72,8.3,1,8,12.5
+Cleo,Focal,Problem-solving,6,103,5.8,11,72,15.3,3,8,37.5
+Cleo,Focal,Integration and ecosystem,60,103,58.3,31,72,43.1,2,8,25.0
+Cleo,Focal,Implementation and cost,7,103,6.8,22,72,30.6,3,8,37.5
+Orderful,Focal,Commercial discovery,33,120,27.5,49,72,68.1,5,8,62.5
+Orderful,Focal,Comparison,0,120,0.0,7,72,9.7,2,8,25.0
+Orderful,Focal,Problem-solving,5,120,4.2,5,72,6.9,0,8,0.0
+Orderful,Focal,Integration and ecosystem,48,120,40.0,20,72,27.8,1,8,12.5
+Orderful,Focal,Implementation and cost,11,120,9.2,23,72,31.9,1,8,12.5
+Boomi,Focal,Commercial discovery,79,180,43.9,22,72,30.6,3,8,37.5
+Boomi,Focal,Comparison,4,180,2.2,11,72,15.3,0,8,0.0
+Boomi,Focal,Problem-solving,5,180,2.8,8,72,11.1,0,8,0.0
+Boomi,Focal,Integration and ecosystem,65,180,36.1,19,72,26.4,1,8,12.5
+Boomi,Focal,Implementation and cost,5,180,2.8,10,72,13.9,0,8,0.0
+eZCom,Focal,Commercial discovery,1,445,0.2,16,72,22.2,1,8,12.5
+eZCom,Focal,Comparison,0,445,0.0,3,72,4.2,0,8,0.0
+eZCom,Focal,Problem-solving,0,445,0.0,0,72,0.0,0,8,0.0
+eZCom,Focal,Integration and ecosystem,441,445,99.1,3,72,4.2,0,8,0.0
+eZCom,Focal,Implementation and cost,0,445,0.0,0,72,0.0,2,8,25.0
+SEEBURGER,Focal,Commercial discovery,52,118,44.1,12,72,16.7,1,8,12.5
+SEEBURGER,Focal,Comparison,0,118,0.0,0,72,0.0,1,8,12.5
+SEEBURGER,Focal,Problem-solving,1,118,0.8,0,72,0.0,0,8,0.0
+SEEBURGER,Focal,Integration and ecosystem,59,118,50.0,2,72,2.8,2,8,25.0
+SEEBURGER,Focal,Implementation and cost,1,118,0.8,0,72,0.0,1,8,12.5
+1 EDI Source,Focal,Commercial discovery,48,288,16.7,3,72,4.2,2,8,25.0
+1 EDI Source,Focal,Comparison,2,288,0.7,0,72,0.0,0,8,0.0
+1 EDI Source,Focal,Problem-solving,11,288,3.8,0,72,0.0,2,8,25.0
+1 EDI Source,Focal,Integration and ecosystem,29,288,10.1,0,72,0.0,0,8,0.0
+1 EDI Source,Focal,Implementation and cost,4,288,1.4,0,72,0.0,1,8,12.5
+Acclimate Technologies,Benchmark,Commercial discovery,18,32,56.2,0,72,0.0,0,8,0.0
+Acclimate Technologies,Benchmark,Comparison,0,32,0.0,0,72,0.0,0,8,0.0
+Acclimate Technologies,Benchmark,Problem-solving,0,32,0.0,0,72,0.0,0,8,0.0
+Acclimate Technologies,Benchmark,Integration and ecosystem,8,32,25.0,0,72,0.0,0,8,0.0
+Acclimate Technologies,Benchmark,Implementation and cost,1,32,3.1,0,72,0.0,0,8,0.0

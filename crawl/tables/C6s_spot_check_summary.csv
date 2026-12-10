@@ -1,0 +1,21 @@
+section,item,reviewed_or_count,agreed,corrected,agreement_pct
+By brand,SPS Commerce,20,20,0,100.0
+By brand,TrueCommerce,20,16,4,80.0
+By brand,Cleo,20,17,3,85.0
+By brand,Orderful,20,15,5,75.0
+By brand,Boomi,20,18,2,90.0
+By brand,eZCom,20,20,0,100.0
+By brand,SEEBURGER,20,16,4,80.0
+By brand,1 EDI Source,20,17,3,85.0
+By brand,Acclimate Technologies,20,14,6,70.0
+By how the label was assigned,keywords,141,114,27,80.9
+By how the label was assigned,rule 1 directory,24,24,0,100.0
+By how the label was assigned,rule 2 EDI reference,15,15,0,100.0
+Total,All reviewed pages,180,153,27,85.0
+Label added by reviewer (keywords missed it),commercial discovery,5,,,
+Label added by reviewer (keywords missed it),problem-solving,4,,,
+Label added by reviewer (keywords missed it),implementation and cost,4,,,
+Label added by reviewer (keywords missed it),comparison,2,,,
+Label removed by reviewer (wrongly applied),commercial discovery,8,,,
+Label removed by reviewer (wrongly applied),integration and ecosystem,5,,,
+Label removed by reviewer (wrongly applied),problem-solving,4,,,

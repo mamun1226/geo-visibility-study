@@ -1,0 +1,46 @@
+brand,url,title,h1,matched_terms
+IBM Sterling,https://www.ibm.com/products/b2b-integrator,IBM Sterling B2B Integrator,IBM Sterling B2B Integrator,b2b; sterling
+IBM Sterling,https://www.ibm.com/new/training/sterling-b2b-integrator-and-sterling-file-gateway-courses,Sterling B2B Integrator and Sterling File Gateway courses | IBM,Sterling B2B Integrator and Sterling File Gateway courses,b2b; sterling; file gateway
+IBM Sterling,https://www.ibm.com/case-studies/niagara-bottling-watson-customer-engagement-edi,Niagara Bottling | IBM,Niagara Bottling,edi
+IBM Sterling,https://www.ibm.com/case-studies/brother-international-europe,Brother International Europe | IBM,Cutting supply chain risks and saving millions,supply chain
+IBM Sterling,https://www.ibm.com/products/einvoicing,IBM Sterling eInvoicing - Overview,IBM Sterling eInvoicing,sterling; einvoicing
+IBM Sterling,https://www.ibm.com/training/course/ibm-sterling-b2b-integrator-fundamentals-ODC6105G,IBM Sterling B2B Integrator Fundamentals | ODC6105G | IBM Training Course,,b2b; sterling
+IBM Sterling,https://www.ibm.com/training/course/managing-ibm-sterling-file-gateway-ODC6100G,Managing IBM Sterling File Gateway | ODC6100G | IBM Training Course,,sterling; file gateway
+IBM Sterling,https://www.ibm.com/products/b2b-integration-saas,IBM Sterling B2B Integration SaaS,IBM Sterling B2B Integration SaaS,b2b; sterling
+IBM Sterling,https://www.ibm.com/docs/en/b2b-integrator,IBM Sterling B2B Integrator IBM Sterling B2B Integrator | IBM Documentation,,b2b; sterling
+IBM Sterling,https://www.ibm.com/solutions/supply-chain,Supply chain solutions | IBM,AI-powered supply chain management solutions,supply chain
+IBM Sterling,https://www.ibm.com/docs/en/b2bis?topic=business-transaction-intelligence,Business Transaction Intelligence | IBM Sterling B2B Integration SaaS SaaS | IBM Documentation,Business Transaction Intelligence,b2b; sterling
+IBM Sterling,https://www.ibm.com/products/control-center,IBM Sterling Control Center Monitor - Overview,IBM Sterling Control Center Monitor,sterling
+IBM Sterling,https://www.ibm.com/products/secure-proxy,IBM Sterling Secure Proxy,IBM Sterling Secure Proxy,sterling
+IBM Sterling,https://www.ibm.com/docs/en/b2badv-communication/1.0.0?topic=communications-overview,B2B Advanced Communications overview | IBM Multi-Enterprise Integration Gateway 1.0.0 | IBM Documentation,B2B Advanced Communications overview,b2b
+IBM Sterling,https://www.ibm.com/products/order-management,IBM Sterling Order Management,IBM Sterling Order Management,sterling
+IBM Sterling,https://www.ibm.com/think/topics/b2b-integration,What is B2B Integration? | IBM,What is B2B integration?,b2b
+IBM Sterling,https://www.ibm.com/case-studies/saint-gobain-sterling-supply-chain,Saint-Gobain | IBM,Reshaping supply chain processes with automation,sterling; supply chain
+OpenText,https://www.opentext.com/products/trading-grid,"OpenText Trading Grid | EDI, API, and B2B Integration",OpenText Trading Grid,edi; b2b; trading grid
+OpenText,https://www.opentext.com/products/supply-chain-orchestration,Supply Chain Orchestration | OpenText Trading Grid,Supply chain orchestration,trading grid; supply chain; supply chain orchestration
+OpenText,https://www.opentext.com/resources/idc-names-opentext-leader-in-mesccn,IDC: OpenText Supply Chain Digital Transformation Solutions,IDC MarketScape names OpenText a Leader in MESCCN,supply chain
+OpenText,https://www.opentext.com/what-is/order-to-cash,What is Order to Cash (O2C)? | OpenText,What is order to cash (O2C)?,order to cash
+OpenText,https://www.opentext.com/products/supply-chain-traceability,Supply Chain Traceability | OpenText Business Network,Supply chain traceability,supply chain; business network
+OpenText,https://www.opentext.com/products/data-integrator,B2B Gateway & Managed File Transfer (MFT) Software,OpenText Data Integrator,b2b; managed file transfer; mft
+OpenText,https://www.opentext.com/products/business-network-cloud-for-microsoft-dynamics-365,Dynamics 365 EDI integration | OpenText Business Network,OpenText Business Network Cloud for Microsoft Dynamics 365,edi; business network
+OpenText,https://www.opentext.com/products/secure-collaboration,Secure supply chain collaboration software,Secure collaboration,supply chain
+OpenText,https://www.opentext.com/products/b2b-integration-foundation,B2B Integration Solutions for Any Sized Business | OpenText,OpenText B2B Integration Foundation,b2b
+OpenText,https://www.opentext.com/digitize-supply-chains,Supply Chain Digitization | OpenText,Supply chain digitization,supply chain
+OpenText,https://www.opentext.com/products/business-network-cloud,B2B Integration Platform & Supply Chain Solutions | OpenText,OpenText Business Network,b2b; supply chain; business network
+OpenText,https://www.opentext.com/solutions/managed-file-transfer,Managed File Transfer as a Service | OpenText,Managed file transfer as a service (MFTaaS),managed file transfer
+OpenText,https://www.opentext.com/products/trading-grid-command-center,OpenText Trading Grid Command Center,OpenText Trading Grid Command Center,trading grid
+OpenText,https://www.opentext.com/solutions/trading-partner-management,Supplier Management Solution | OpenText,Trading Partner Community Management,trading partner
+OpenText,https://www.opentext.com/what-is/b2b-integration,What is B2B integration? | OpenText,What is B2B integration?,b2b
+OpenText,https://www.opentext.com/what-is/electronic-data-interchange,What is EDI? Electronic Data Interchange Explained,What is Electronic Data Interchange (EDI)?,edi
+OpenText,https://www.opentext.com/products/supply-chain-insights,Supply Chain Insights | OpenText Business Network,Supply chain insights,supply chain; business network
+OpenText,https://www.opentext.com/products/b2b-integration-enterprise,Outsourced EDI Services: OpenText B2B Integration Enterprise,OpenText B2B Integration Enterprise,edi; b2b
+OpenText,https://www.opentext.com/products/b2b-integration-essentials,Affordable Cloud Based EDI Software | OpenText B2B Integration,OpenText B2B Integration Essentials,edi; b2b
+OpenText,https://www.opentext.com/aviator-ai/trading-grid-aviator,AI in Supply Chain Management | Trading Grid Aviator,OpenText Trading Grid Aviator,trading grid; supply chain
+OpenText,https://www.opentext.com/products/industry-applications-and-services,Industry applications and services  | OpenText Business Network,Industry applications and services,business network
+OpenText,https://www.opentext.com/products/b2b-integration,B2B Integration Solutions | Automate and Scale B2B Processes,B2B integration,b2b
+OpenText,https://www.opentext.com/solutions/e-invoice-management,E-Invoicing Software & Solutions | OpenText,E-Invoicing solutions,e invoicing
+OpenText,https://www.opentext.com/products/trading-grid-e-invoicing,OpenText Trading Grid e-Invoicing,OpenText Trading Grid e-Invoicing,trading grid; e invoicing
+OpenText,https://www.opentext.com/products/core-secure-access,Supply Chain Collaboration | OpenText Core Secure Access,OpenText Core Secure Access,supply chain
+OpenText,https://www.opentext.com/products/business-network-cloud-for-netsuite,NetSuite EDI Integration | OpenText Business Network,OpenText Business Network Cloud for NetSuite,edi; business network
+OpenText,https://www.opentext.com/customers/project-lead-the-way,B2B Integration and EDI Success Story: PLTW,Project Lead the Way (PLTW),edi; b2b
+OpenText,https://www.opentext.com/customers/metal-tech-mfg,B2B & EDI Integration Customer Success: Metal Tech MFG | OpenText,Metal Tech MFG,edi; b2b

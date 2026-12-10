@@ -1,0 +1,41 @@
+query_id,intent,GO_set,J_GO_AIO,AIO_set,J_GO_GPT,GPT_set,J_GO_GEM,GEM_set
+Q01,Commercial discovery,Cleo|Orderful|SPS Commerce|TrueCommerce,0.75,Cleo|Orderful|TrueCommerce,0.6,Orderful|SPS Commerce|TrueCommerce|eZCom,0.8,Cleo|Orderful|SPS Commerce|TrueCommerce|eZCom
+Q02,Commercial discovery,Cleo|OpenText|SPS Commerce|TrueCommerce,0.6,Cleo|Orderful|SPS Commerce|TrueCommerce,0.5,Cleo|IBM Sterling|Orderful|SPS Commerce|TrueCommerce,0.5,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce
+Q03,Commercial discovery,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce,0.5,Cleo|Orderful|SPS Commerce|TrueCommerce,0.7778,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SPS Commerce|TrueCommerce|eZCom,1.0,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce
+Q04,Commercial discovery,1 EDI Source|Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce,0.7143,Cleo|IBM Sterling|OpenText|Orderful|SPS Commerce|TrueCommerce,0.5,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce|eZCom,0.625,Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce
+Q05,Commercial discovery,Orderful|SPS Commerce,0.5,Orderful,0.6667,Orderful|SPS Commerce|TrueCommerce,0.3333,Boomi|Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce
+Q06,Commercial discovery,Cleo|TrueCommerce,1.0,Cleo|TrueCommerce,0.0,,0.3333,Boomi|Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce
+Q07,Commercial discovery,1 EDI Source|Boomi|Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce|eZCom,0.6667,Boomi|Cleo|IBM Sterling|OpenText|SPS Commerce|TrueCommerce|eZCom,0.7,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce|eZCom,0.7,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce|eZCom
+Q08,Commercial discovery,Boomi|Cleo|OpenText|SPS Commerce|TrueCommerce,0.4286,1 EDI Source|Cleo|IBM Sterling|SPS Commerce|TrueCommerce,0.6667,Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce,0.5,Cleo|IBM Sterling|OpenText|Orderful|SEEBURGER|SPS Commerce|TrueCommerce
+Q09,Comparison,SEEBURGER|TrueCommerce,0.0,,0.0,,0.0,
+Q10,Comparison,Orderful,0.0,,0.0,,0.0,
+Q11,Comparison,,undefined,,undefined,,undefined,
+Q12,Comparison,TrueCommerce,0.0,,0.0,IBM Sterling|OpenText|SPS Commerce,0.2,Boomi|Cleo|OpenText|SPS Commerce|TrueCommerce
+Q13,Comparison,Orderful,0.0,,0.0,,0.0,
+Q14,Comparison,Cleo|TrueCommerce,0.5,TrueCommerce,0.0,,0.5,Boomi|Cleo|SPS Commerce|TrueCommerce
+Q15,Comparison,,0.0,IBM Sterling|SPS Commerce,undefined,,0.0,Boomi|Orderful|SPS Commerce|TrueCommerce
+Q16,Comparison,TrueCommerce,0.0,Boomi|Cleo|Orderful|eZCom,0.0,,0.0,Boomi|Cleo|Orderful
+Q17,Problem-solving,1 EDI Source|TrueCommerce,0.0,Orderful,0.0,,0.0,Boomi|Orderful|SPS Commerce
+Q18,Problem-solving,,undefined,,undefined,,undefined,
+Q19,Problem-solving,,undefined,,undefined,,undefined,
+Q20,Problem-solving,,undefined,,undefined,,0.0,SPS Commerce
+Q21,Problem-solving,Cleo|SPS Commerce|TrueCommerce,0.6667,SPS Commerce|TrueCommerce,0.0,,0.0,
+Q22,Problem-solving,1 EDI Source|Cleo|OpenText,0.3333,Cleo,0.3333,Boomi|Cleo|IBM Sterling|OpenText|SPS Commerce,0.0,
+Q23,Problem-solving,Cleo|SPS Commerce,0.6667,Cleo|Orderful|SPS Commerce,0.5,Boomi|Cleo|IBM Sterling|SPS Commerce,0.0,
+Q24,Problem-solving,,undefined,,0.0,SPS Commerce,0.0,Boomi|Cleo|SPS Commerce|TrueCommerce
+Q25,Integration and ecosystem,SPS Commerce|TrueCommerce,0.4,Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce,0.5,Boomi|Orderful|SPS Commerce|TrueCommerce,0.4,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce
+Q26,Integration and ecosystem,SPS Commerce,0.3333,Cleo|SPS Commerce|TrueCommerce,0.1667,Boomi|Cleo|IBM Sterling|OpenText|SEEBURGER|SPS Commerce,0.1667,Boomi|Cleo|IBM Sterling|OpenText|SEEBURGER|SPS Commerce
+Q27,Integration and ecosystem,SPS Commerce|TrueCommerce,0.6667,Cleo|SPS Commerce|TrueCommerce,0.5,Boomi|Cleo|SPS Commerce|TrueCommerce,0.4,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce
+Q28,Integration and ecosystem,SPS Commerce|TrueCommerce,0.6667,Cleo|SPS Commerce|TrueCommerce,0.6667,Orderful|SPS Commerce|TrueCommerce,0.3333,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce|eZCom
+Q29,Integration and ecosystem,Boomi|Orderful|SEEBURGER|TrueCommerce,0.25,Orderful,0.0,,0.2,Boomi|Cleo
+Q30,Integration and ecosystem,OpenText|SEEBURGER|TrueCommerce,0.3333,OpenText,0.0,,0.25,Boomi|Cleo|IBM Sterling|OpenText|Orderful|SPS Commerce|TrueCommerce
+Q31,Integration and ecosystem,Cleo|TrueCommerce,0.5,Cleo,0.0,,0.3333,Boomi|Cleo|IBM Sterling|OpenText|SPS Commerce|TrueCommerce
+Q32,Integration and ecosystem,Cleo|SPS Commerce|TrueCommerce,1.0,Cleo|SPS Commerce|TrueCommerce,0.5,Orderful|SPS Commerce|TrueCommerce,0.6,Cleo|Orderful|SPS Commerce|TrueCommerce|eZCom
+Q33,Implementation and cost,Cleo,0.5,Cleo|Orderful,0.2,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce,0.2,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce
+Q34,Implementation and cost,TrueCommerce,0.0,,0.0,,0.0,
+Q35,Implementation and cost,Cleo|TrueCommerce,0.0,,0.3333,Boomi|Cleo|IBM Sterling|OpenText|SPS Commerce|TrueCommerce,0.5,Cleo|Orderful|SPS Commerce|TrueCommerce
+Q36,Implementation and cost,TrueCommerce|eZCom,0.5,TrueCommerce,0.0,,0.0,
+Q37,Implementation and cost,Cleo|Orderful|SPS Commerce,1.0,Cleo|Orderful|SPS Commerce,0.75,Cleo|Orderful|SPS Commerce|TrueCommerce,0.6,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce
+Q38,Implementation and cost,SEEBURGER,0.0,,0.0,Boomi|Cleo|OpenText|Orderful|SPS Commerce|TrueCommerce,0.0,Boomi|Cleo|Orderful|SPS Commerce|TrueCommerce
+Q39,Implementation and cost,TrueCommerce|eZCom,0.0,,0.0,,0.0,
+Q40,Implementation and cost,1 EDI Source|SPS Commerce,0.0,Cleo,0.1667,Cleo|IBM Sterling|OpenText|SPS Commerce|TrueCommerce,0.25,Cleo|SPS Commerce|TrueCommerce

@@ -1,0 +1,6 @@
+brand,url,title,why_the_rule_was_not_applied,labelled_by
+SPS Commerce,https://www.spscommerce.com/edi-document/ucc-128-label/,What is a UCC 128 (GS1 128) Label? An EDI Guide,Rule 2 not applied: in the reference folder but not one numbered transaction set,keywords
+eZCom,https://www.ezcomsoftware.com/retailer-edi/edi-retailers/,EDI Trading Partner Directory | eZCom Software,"Rule 1 not applied: a listing of many retailers, not a page devoted to one",keywords
+1 EDI Source,https://www.1edisource.com/resources/edi-transactions-sets/,Common EDI Transactions and Their Importance | 1 EDI Source,Rule 2 not applied: in the reference folder but not one numbered transaction set,keywords
+1 EDI Source,https://www.1edisource.com/resources/library/edi-101-guide/,EDI 101 Guide | 1 EDI Source,Rule 2 not applied: number in the slug but outside a transaction-set reference series,keywords
+1 EDI Source,https://www.1edisource.com/resources/library/edi-102-retail-cpg-grocery-guide/,EDI 102 Retail CPG Grocery Guide | Learn EDI Best Practices & Benefits | 1 EDI Source,Rule 2 not applied: number in the slug but outside a transaction-set reference series,keywords

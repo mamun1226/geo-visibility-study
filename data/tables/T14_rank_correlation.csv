@@ -1,0 +1,13 @@
+metric,surface_a,surface_b,n_brands,spearman_rho
+mention rate,GO,AIO,10,0.7523
+mention rate,GO,GPT,10,0.6973
+mention rate,GO,GEM,10,0.7744
+mention rate,AIO,GPT,10,0.8476
+mention rate,AIO,GEM,10,0.8571
+mention rate,GPT,GEM,10,0.9726
+MRR,GO,AIO,10,0.7576
+MRR,GO,GPT,10,0.6606
+MRR,GO,GEM,10,0.7939
+MRR,AIO,GPT,10,0.8788
+MRR,AIO,GEM,10,0.8667
+MRR,GPT,GEM,10,0.9636

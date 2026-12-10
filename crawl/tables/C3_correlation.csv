@@ -1,0 +1,11 @@
+comparison,type,n_pairs,spearman_kw_page_share_vs_ai_mention,spearman_kw_page_share_vs_go_mention
+"All eight focal brands, x intent pairs",Primary,40,0.553,0.463
+Excluding Cleo (partial crawl),Primary,35,0.505,0.437
+"Within Commercial discovery only, across brands",Primary,8,0.262,0.344
+"Within Comparison only, across brands",Primary,8,0.205,0.252
+"Within Problem-solving only, across brands",Primary,8,0.61,0.717
+"Within Integration and ecosystem only, across brands",Primary,8,0.0,0.036
+"Within Implementation and cost only, across brands",Primary,8,0.851,0.209
+"Keywords only, without content rules",Sensitivity,40,0.649,0.549
+Excluding eZCom and 1 EDI Source,Sensitivity,30,0.589,0.532
+"Excluding eZCom, 1 EDI Source and Cleo",Sensitivity,25,0.521,0.533
